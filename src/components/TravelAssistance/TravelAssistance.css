@@ -1,0 +1,83 @@
+.bg-container {
+  background-color: #f5e7fe;
+  width: 80%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #0f0118;
+  box-sizing: border-box;
+}
+
+.heading1 {
+  text-align: center;
+  color: #1e3a8a;
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.travel-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+.button {
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  margin: 5px 0;
+  width: 40%;
+  border-radius: 4px;
+}
+
+.error {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.active-alert {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alert-status {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.alert-status img {
+  max-width: 100px;
+  margin-bottom: 15px;
+}
+
+.alert-status button {
+  margin-top: 10px;
+}

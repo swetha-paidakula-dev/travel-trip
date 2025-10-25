@@ -1,0 +1,10 @@
+.mytrips-page {
+  background-color: burlywood;
+  height: 60vh;
+  width: 40vw;
+  background-size: cover;
+  margin-left: 600px;
+  margin-top: 100px;
+  text-align: center;
+  padding-top: 20px;
+}
